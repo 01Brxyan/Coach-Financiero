@@ -56,6 +56,9 @@ Posibilidad de exportar tu bitácora en PDF.
 
 Creado con dedicación por 
 Brayan Castro
+
 Karen Ximena
+
+
 
 Inspirado en la idea de combinar educación financiera + crecimiento personal.
