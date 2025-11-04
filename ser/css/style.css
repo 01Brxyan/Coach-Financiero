@@ -1,0 +1,236 @@
+/* === VARIABLES DE COLOR === */
+:root {
+    --color-primario: #4CAF50;
+    --color-secundario: #2196F3;
+    --color-fondo: #f2f7f5;
+    --color-blanco: #accca0;
+    --color-texto: #333;
+    --color-sombra: rgba(0, 0, 0, 0.1);
+    --color-destacado: #ffd54f;
+  }
+
+  /* === RESETEO GENERAL === */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  body {
+    background: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  
+  /* === CABECERA === */
+  header {
+    background: linear-gradient(135deg, var(--color-primario), var(--color-secundario));
+    color: var(--color-blanco);
+    padding: 1.5rem 1rem;
+    text-align: center;
+    box-shadow: 0 4px 10px var(--color-sombra);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  
+  header h1 {
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+  }
+  
+  nav ul {
+    margin-top: 1rem;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  nav ul li {
+    margin: 0.4rem;
+  }
+  
+  nav ul li a {
+    color: var(--color-blanco);
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    transition: all 0.3s ease;
+  }
+  
+  nav ul li a:hover {
+    background: var(--color-blanco);
+    color: var(--color-primario);
+  }
+  
+  /* === SECCIONES === */
+  main {
+    padding: 2rem 1rem;
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    color: black;
+  }
+  
+  section {
+    background: var(--color-blanco);
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px var(--color-sombra);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  section:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px var(--color-sombra);
+  }
+  
+  /* Borde superior con color degradado */
+  section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background: linear-gradient(90deg, var(--color-primario), var(--color-secundario));
+    border-radius: 15px 15px 0 0;
+  }
+  
+  /* === TÍTULOS === */
+  h2 {
+    color: black;
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+  }
+  
+  h2::before {
+    content: "💰";
+    font-size: 1.2rem;
+    color: black;
+  }
+  
+  /* === FORMULARIOS === */
+  form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+  }
+  
+  input,
+  textarea {
+    width: 100%;
+    padding: 0.7rem;
+    border: 2px solid #ffffff;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    transition: border 0.2s ease;
+    font-size: 0.95rem;
+  }
+  
+  input:focus,
+  textarea:focus {
+    border-color: black;
+    outline: none;
+  }
+  
+  /* === BOTONES === */
+  button {
+    display: inline-block;
+    background: var(--color-secundario);
+    color: black;
+    padding: 0.6rem 1.3rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s;
+    font-weight: 600;
+  }
+  
+  button:hover {
+    background: var(--color-primario);
+    transform: scale(1.05);
+  }
+  
+  /* === LISTAS === */
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  li {
+    background: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    padding: 0.7rem 1rem;
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+    transition: background 0.3s ease;
+  }
+  
+  li:hover {
+    background: #e8f5e9;
+  }
+  
+  /* === SIMULADOR DE AHORRO === */
+  #resultadoSimulador p {
+    background: #e3f2fd;
+    border-left: 5px solid var(--color-secundario);
+    padding: 0.8rem;
+    border-radius: 8px;
+    font-weight: 600;
+    color: var(--color-secundario);
+  }
+  
+  /* === BITÁCORA EMOCIONAL === */
+  #listaBitacora li {
+    border-left: 5px solid var(--color-destacado);
+    background: #fff8e1;
+  }
+  
+  #listaBitacora strong {
+    color: #ff9800;
+  }
+  
+  /* === PIE DE PÁGINA === */
+  footer {
+    text-align: center;
+    padding: 1.5rem;
+    background: var(--color-primario);
+    color: var(--color-blanco);
+    margin-top: 2rem;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+  }
+  
+  /* === ANIMACIONES === */
+  @keyframes aparecer {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  section, button, li {
+    animation: aparecer 0.5s ease;
+  }
+  
+  /* === RESPONSIVO === */
+  @media (max-width: 768px) {
+    header h1 {
+      font-size: 1.4rem;
+    }
+    nav ul li a {
+      padding: 0.4rem 0.8rem;
+    }
+    main {
+      padding: 1rem;
+    }
+  }
+  

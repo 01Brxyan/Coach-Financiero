@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi Coach Financiero Virtual</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Mi Coach Financiero Virtual</h1>
+    <nav>
+      <ul>
+        <li><a href="#objetivo">Objetivo SMART</a></li>
+        <li><a href="#microacciones">Microacciones Semanales</a></li>
+        <li><a href="#simulador">Simulador de Ahorro</a></li>
+        <li><a href="#bitacora">Bitácora Emocional</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="objetivo">
+      <h2>Objetivo SMART</h2>
+      <form id="formObjetivo">
+        <label>Específico:<input type="text" id="especifico" required></label><br>
+        <label>Medible:<input type="text" id="medible" required></label><br>
+        <label>Alcanzable:<input type="text" id="alcanzable" required></label><br>
+        <label>Relevante:<input type="text" id="relevante" required></label><br>
+        <label>Tiempo:<input type="text" id="tiempo" required></label><br>
+        <button type="submit">Guardar Objetivo</button>
+      </form>
+      <div id="objetivoGuardado"></div>
+    </section>
+
+    <section id="microacciones">
+      <h2>Microacciones Semanales</h2>
+      <ul id="listaMicroacciones">
+        <!-- Aquí se generarán o listarán las microacciones -->
+      </ul>
+      <button id="agregarMicroaccion">Agregar Microacción</button>
+    </section>
+
+    <section id="simulador">
+      <h2>Simulador de Ahorro</h2>
+      <form id="formSimulador">
+        <label>Monto inicial:<input type="number" id="montoInicial" value="0"></label><br>
+        <label>Aporte semanal:<input type="number" id="aporteSemanal" value="0"></label><br>
+        <label>Semanas:<input type="number" id="semanas" value="0"></label><br>
+        <button type="submit">Simular</button>
+      </form>
+      <div id="resultadoSimulador"></div>
+    </section>
+
+    <section id="bitacora">
+      <h2>Bitácora Emocional Financiera</h2>
+      <form id="formBitacora">
+        <label>Fecha:<input type="date" id="fechaBitacora" required></label><br>
+        <label>Emoción principal:<input type="text" id="emocionBitacora" required></label><br>
+        <label>Reflexión financiera:<textarea id="reflexionBitacora" rows="3" required></textarea></label><br>
+        <button type="submit">Guardar Entrada</button>
+      </form>
+      <ul id="listaBitacora">
+        <!-- Entradas guardadas -->
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Mi Coach Financiero Virtual</p>
+  </footer>
+
+  <script src="./js/inicio.js"></script>
+</body>
+</html>
